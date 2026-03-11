@@ -1,0 +1,122 @@
+    /* src/styles/ArticleCard.css */
+    .article-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+    }
+
+    .article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    }
+
+    .category-badge {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    }
+
+    .category-personal { background: #ff9ff3; color: white; }
+    .category-tecnologia { background: #54a0ff; color: white; }
+    .category-viajes { background: #5f27cd; color: white; }
+    .category-cocina { background: #ff6348; color: white; }
+    .category-libros { background: #2ed573; color: white; }
+    .category-otros { background: #747d8c; color: white; }
+
+    .card-actions {
+    display: flex;
+    gap: 0.5rem;
+    }
+
+    .btn {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+    }
+
+    .btn-edit {
+    background: #74b9ff;
+    color: white;
+    text-decoration: none;
+    }
+
+    .btn-edit:hover {
+    background: #0984e3;
+    }
+
+    .btn-delete {
+    background: #fd79a8;
+    color: white;
+    }
+
+    .btn-delete:hover {
+    background: #e84393;
+    }
+
+    .btn-delete.confirm {
+    background: #d63031;
+    animation: pulse 0.5s infinite;
+    }
+
+    @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+    }
+
+    .article-title {
+    margin: 1rem 0;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    }
+
+    .article-title a {
+    color: #2d3436;
+    text-decoration: none;
+    transition: color 0.2s;
+    }
+
+    .article-title a:hover {
+    color: #6c5ce7;
+    }
+
+    .article-preview {
+    color: #636e72;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    }
+
+    .card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #999;
+    margin-bottom: 1rem;
+    }
+
+    .read-more {
+    display: inline-block;
+    color: #6c5ce7;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+    }
+
+    .read-more:hover {
+    color: #5f3dc4;
+    }

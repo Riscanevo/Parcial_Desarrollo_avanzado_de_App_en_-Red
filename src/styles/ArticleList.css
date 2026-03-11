@@ -1,0 +1,32 @@
+    /* src/styles/ArticleList.css */
+    .article-list {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    }
+
+    .list-title {
+    color: #333;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2rem;
+    }
+
+    .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    }
+
+    .no-articles {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #666;
+    }
+
+    @media (max-width: 768px) {
+    .articles-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    }
